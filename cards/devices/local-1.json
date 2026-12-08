@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "local-1",
-  "updatedAt": "2026-12-07T01:15:12.939Z",
+  "updatedAt": "2026-12-08T02:54:33.708Z",
   "daily": [
     {
       "agent": "all",
@@ -6837,51 +6837,159 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 371479,
-      "cacheReadTokens": 1682171,
-      "inputTokens": 98,
+      "cacheCreationTokens": 17632220,
+      "cacheReadTokens": 1402511887,
+      "inputTokens": 20664723,
       "metadata": {
         "agents": [
-          "claude"
+          "antigravity",
+          "claude",
+          "codex",
+          "opencode",
+          "pi"
         ]
       },
       "modelBreakdowns": [
         {
-          "cacheCreation1hTokens": 89818,
-          "cacheCreationTokens": 89818,
-          "cacheReadTokens": 703194,
-          "cost": 1.0931388000000002,
-          "inputTokens": 34,
+          "cacheCreation1hTokens": 3999008,
+          "cacheCreationTokens": 3999008,
+          "cacheReadTokens": 333168547,
+          "cost": 122.95813739999988,
+          "inputTokens": 3736,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 11691
+          "outputTokens": 1215871
         },
         {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 281661,
-          "cacheReadTokens": 978977,
-          "cost": 0.053174295,
-          "inputTokens": 64,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 219594361,
+          "cost": 73.65743715000013,
+          "inputTokens": 7076541,
+          "modelName": "gemini-4-neon",
+          "outputTokens": 811989
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 64879339,
+          "cost": 28.719643799999997,
+          "inputTokens": 2247094,
+          "modelName": "gemini-4-carbon",
+          "outputTokens": 190432
+        },
+        {
+          "cacheCreation1hTokens": 1802847,
+          "cacheCreationTokens": 5314858,
+          "cacheReadTokens": 46206213,
+          "cost": 26.318052800000025,
+          "inputTokens": 1588,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 570284
+        },
+        {
+          "cacheCreation1hTokens": 685219,
+          "cacheCreationTokens": 685219,
+          "cacheReadTokens": 28379129,
+          "cost": 25.476633800000002,
+          "inputTokens": 288,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 220875
+        },
+        {
+          "cacheCreation1hTokens": 3558394,
+          "cacheCreationTokens": 7633135,
+          "cacheReadTokens": 109540087,
+          "cost": 8.861485794999995,
+          "inputTokens": 2634,
           "modelName": "claude-haiku-5-5",
-          "outputTokens": 16341
+          "outputTokens": 1844147
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 26054528,
+          "cost": 6.9965148,
+          "inputTokens": 1486041,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 141898
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 30981057,
+          "cost": 6.7070982749999954,
+          "inputTokens": 1668916,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 158270
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 230600192,
+          "cost": 3.330614952000005,
+          "inputTokens": 3123266,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 439483
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 44303424,
+          "cost": 1.5660717699999998,
+          "inputTokens": 700107,
+          "modelName": "[pi] glm-5.3-flash",
+          "outputTokens": 263906,
+          "storedCost": 1.5660717699999998
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 232933376,
+          "cost": 1.0087507216000007,
+          "inputTokens": 3115430,
+          "modelName": "deepseek-v4.1-flash-1017",
+          "outputTokens": 543444
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 22674,
+          "cost": 0,
+          "inputTokens": 30812,
+          "missingPricing": true,
+          "modelName": "gemini-4-hydrogen-tiered-high",
+          "outputTokens": 2416
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 35848960,
+          "cost": 0,
+          "inputTokens": 1208270,
+          "modelName": "[pi] glm-5.4",
+          "outputTokens": 426912,
+          "storedCost": 0
         }
       ],
       "modelsUsed": [
+        "[pi] glm-5.3-flash",
+        "[pi] glm-5.4",
+        "claude-fable-5-2",
         "claude-haiku-5-5",
-        "claude-opus-5-5"
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-1017",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-hydrogen-tiered-high",
+        "gemini-4-neon",
+        "gpt-6.2-sol"
       ],
-      "outputTokens": 28032,
+      "outputTokens": 6829927,
       "period": "2026-12-07",
-      "totalCost": 1.1463130950000002,
-      "totalTokens": 2081780
+      "totalCost": 305.60044126360015,
+      "totalTokens": 1449293939
     }
   ],
   "totals": {
-    "cacheCreationTokens": 466340360,
-    "cacheReadTokens": 31016648823,
-    "inputTokens": 222262168,
-    "outputTokens": 139922296,
-    "totalCost": 9189.166847274,
-    "totalTokens": 31857754194,
+    "cacheCreationTokens": 483601101,
+    "cacheReadTokens": 32417478539,
+    "inputTokens": 242926793,
+    "outputTokens": 146724191,
+    "totalCost": 9493.6209754426,
+    "totalTokens": 33304966353,
     "unpricedModels": [
       "chat_model",
       "deepseek-v4-flash-free",
@@ -6894,11 +7002,11 @@
   "tools": [
     [
       "Claude Code",
-      8406.491457544
+      8703.9490709126
     ],
     [
       "Codex",
-      775.7047241800002
+      782.7012389800002
     ],
     [
       "Gemini",
