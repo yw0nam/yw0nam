@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-1",
-  "updatedAt": "2026-12-18T01:20:18.254Z",
+  "updatedAt": "2026-12-19T01:20:14.569Z",
   "daily": [
     {
       "agent": "all",
@@ -8624,41 +8624,50 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 237022,
-      "cacheReadTokens": 18695150,
-      "inputTokens": 931515,
+      "cacheCreationTokens": 856485,
+      "cacheReadTokens": 79706704,
+      "inputTokens": 2733040,
       "metadata": {
         "agents": [
           "antigravity",
-          "claude"
+          "claude",
+          "codex"
         ]
       },
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 10077975,
-          "cost": 3.74988825,
-          "inputTokens": 316714,
+          "cacheReadTokens": 58627064,
+          "cost": 19.921119600000004,
+          "inputTokens": 2025670,
           "modelName": "gemini-4-neon",
-          "outputTokens": 58043
+          "outputTokens": 231849
         },
         {
-          "cacheCreation1hTokens": 33502,
-          "cacheCreationTokens": 33502,
-          "cacheReadTokens": 0,
-          "cost": 0.5576840000000001,
-          "inputTokens": 2,
+          "cacheCreation1hTokens": 192455,
+          "cacheCreationTokens": 192455,
+          "cacheReadTokens": 4242543,
+          "cost": 3.6208886000000007,
+          "inputTokens": 120,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 14483
+          "outputTokens": 61613
         },
         {
-          "cacheCreation1hTokens": 84081,
-          "cacheCreationTokens": 84081,
-          "cacheReadTokens": 71741,
-          "cost": 0.4931661,
-          "inputTokens": 4,
+          "cacheCreation1hTokens": 197323,
+          "cacheCreationTokens": 197323,
+          "cacheReadTokens": 98219,
+          "cost": 1.1586499000000001,
+          "inputTokens": 8,
           "modelName": "claude-sonnet-5-5",
-          "outputTokens": 14966
+          "outputTokens": 35952
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1831400,
+          "cost": 0.461742,
+          "inputTokens": 92271,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 9406
         },
         {
           "cacheCreation1hTokens": 0,
@@ -8670,13 +8679,13 @@
           "outputTokens": 182848
         },
         {
-          "cacheCreation1hTokens": 119439,
-          "cacheCreationTokens": 119439,
-          "cacheReadTokens": 629725,
-          "cost": 0.03845215,
-          "inputTokens": 26,
+          "cacheCreation1hTokens": 362513,
+          "cacheCreationTokens": 466707,
+          "cacheReadTokens": 6991769,
+          "cost": 0.387657,
+          "inputTokens": 202,
           "modelName": "claude-haiku-5-5",
-          "outputTokens": 16529
+          "outputTokens": 86519
         }
       ],
       "modelsUsed": [
@@ -8684,21 +8693,22 @@
         "claude-opus-5-5",
         "claude-sonnet-5-5",
         "deepseek-v4.1-flash",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "gpt-6.2-sol"
       ],
-      "outputTokens": 286869,
+      "outputTokens": 608187,
       "period": "2026-12-18",
-      "totalCost": 5.290533054000001,
-      "totalTokens": 20178383
+      "totalCost": 26.001399654,
+      "totalTokens": 84009237
     }
   ],
   "totals": {
-    "cacheCreationTokens": 120181138,
-    "cacheReadTokens": 2400603578,
-    "inputTokens": 158907333,
-    "outputTokens": 19018963,
-    "totalCost": 1729.7168601108,
-    "totalTokens": 2700670204,
+    "cacheCreationTokens": 120800601,
+    "cacheReadTokens": 2461615132,
+    "inputTokens": 160708858,
+    "outputTokens": 19340281,
+    "totalCost": 1750.4277267108,
+    "totalTokens": 2764501058,
     "unpricedModels": [
       "chat_model",
       "muse-spark-1.2-contributor-free"
@@ -8707,11 +8717,11 @@
   "tools": [
     [
       "Claude Code",
-      1297.3252119408
+      1317.5743365408
     ],
     [
       "Codex",
-      268.7490336
+      269.21077560000003
     ],
     [
       "Gemini",
