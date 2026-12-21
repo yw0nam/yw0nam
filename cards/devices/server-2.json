@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-2",
-  "updatedAt": "2026-12-20T01:25:06.001Z",
+  "updatedAt": "2026-12-21T01:25:07.954Z",
   "daily": [
     {
       "agent": "all",
@@ -379,11 +379,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 3339456,
-          "cost": 0.07563958999999996,
+          "cost": 0.07563958999999995,
           "inputTokens": 157310,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 54998,
-          "storedCost": 0.07563958999999996
+          "storedCost": 0.07563958999999995
         }
       ],
       "modelsUsed": [
@@ -391,7 +391,7 @@
       ],
       "outputTokens": 54998,
       "period": "2026-09-15",
-      "totalCost": 0.07563958999999996,
+      "totalCost": 0.07563958999999995,
       "totalTokens": 3551764
     },
     {
@@ -408,11 +408,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7205312,
-          "cost": 0.17187045500000003,
+          "cost": 0.171870455,
           "inputTokens": 393687,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 137057,
-          "storedCost": 0.17187045500000003
+          "storedCost": 0.171870455
         }
       ],
       "modelsUsed": [
@@ -420,7 +420,7 @@
       ],
       "outputTokens": 137057,
       "period": "2026-09-18",
-      "totalCost": 0.17187045500000003,
+      "totalCost": 0.171870455,
       "totalTokens": 7736056
     },
     {
@@ -466,11 +466,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2203968,
-          "cost": 0.059250094999999996,
+          "cost": 0.05925009499999999,
           "inputTokens": 154981,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 58268,
-          "storedCost": 0.059250094999999996
+          "storedCost": 0.05925009499999999
         }
       ],
       "modelsUsed": [
@@ -478,7 +478,7 @@
       ],
       "outputTokens": 58268,
       "period": "2026-09-22",
-      "totalCost": 0.059250094999999996,
+      "totalCost": 0.05925009499999999,
       "totalTokens": 2417217
     },
     {
@@ -761,11 +761,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6361664,
-          "cost": 0.14278851,
+          "cost": 0.14278850999999998,
           "inputTokens": 304884,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 97989,
-          "storedCost": 0.14278851
+          "storedCost": 0.14278850999999998
         }
       ],
       "modelsUsed": [
@@ -1374,11 +1374,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 18398720,
-          "cost": 0.7000202500000001,
+          "cost": 0.7000202500000003,
           "inputTokens": 366041,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 186305,
-          "storedCost": 0.7000202500000001
+          "storedCost": 0.7000202500000003
         },
         {
           "cacheCreationTokens": 0,
@@ -1405,7 +1405,7 @@
       ],
       "outputTokens": 371612,
       "period": "2026-11-03",
-      "totalCost": 5.454862432999999,
+      "totalCost": 5.454862433,
       "totalTokens": 75669154
     },
     {
@@ -1432,11 +1432,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 15575424,
-          "cost": 0.6102558700000001,
+          "cost": 0.61025587,
           "inputTokens": 337081,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 184862,
-          "storedCost": 0.6102558700000001
+          "storedCost": 0.61025587
         },
         {
           "cacheCreationTokens": 0,
@@ -1684,11 +1684,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 1074432,
-          "cost": 0.04947961000000001,
+          "cost": 0.04947961,
           "inputTokens": 49261,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 19715,
-          "storedCost": 0.04947961000000001
+          "storedCost": 0.04947961
         }
       ],
       "modelsUsed": [
@@ -3690,15 +3690,74 @@
       "period": "2026-12-18",
       "totalCost": 111.56410570400004,
       "totalTokens": 308031104
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 647286,
+      "cacheReadTokens": 11794901,
+      "inputTokens": 163217,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 224764,
+          "cacheCreationTokens": 224764,
+          "cacheReadTokens": 7581080,
+          "cost": 4.650695999999998,
+          "inputTokens": 162,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 66786
+        },
+        {
+          "cacheCreation1hTokens": 52859,
+          "cacheCreationTokens": 52859,
+          "cacheReadTokens": 434382,
+          "cost": 1.1989884000000002,
+          "inputTokens": 16,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 6656
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1181708,
+          "cost": 0.42420509999999995,
+          "inputTokens": 162923,
+          "modelName": "gemini-4-helium",
+          "outputTokens": 5923
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 369663,
+          "cacheReadTokens": 2597731,
+          "cost": 0.12759770500000003,
+          "inputTokens": 116,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 74358
+        }
+      ],
+      "modelsUsed": [
+        "claude-fable-5-2",
+        "claude-haiku-5-5",
+        "claude-opus-5-5",
+        "gemini-4-helium"
+      ],
+      "outputTokens": 153723,
+      "period": "2026-12-21",
+      "totalCost": 6.401487204999996,
+      "totalTokens": 12765363
     }
   ],
   "totals": {
-    "cacheCreationTokens": 195327759,
-    "cacheReadTokens": 15248131898,
-    "inputTokens": 140219488,
-    "outputTokens": 68289154,
-    "totalCost": 3792.363275907,
-    "totalTokens": 15664828335,
+    "cacheCreationTokens": 195975045,
+    "cacheReadTokens": 15259926799,
+    "inputTokens": 140382705,
+    "outputTokens": 68442877,
+    "totalCost": 3798.7647631119994,
+    "totalTokens": 15677593698,
     "unpricedModels": [
       "deepseek-v4.1-flash-free"
     ]
@@ -3706,7 +3765,7 @@
   "tools": [
     [
       "Claude Code",
-      3662.871306807
+      3669.2727940119994
     ],
     [
       "Codex",
