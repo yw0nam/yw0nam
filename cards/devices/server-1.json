@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-1",
-  "updatedAt": "2026-12-20T01:20:10.883Z",
+  "updatedAt": "2026-12-21T01:20:12.923Z",
   "daily": [
     {
       "agent": "all",
@@ -7521,11 +7521,11 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 128,
-          "cost": 0.00094764,
+          "cost": 0.0009476399999999999,
           "inputTokens": 4032,
           "modelName": "[pi] glm-5.3-flash",
           "outputTokens": 678,
-          "storedCost": 0.00094764
+          "storedCost": 0.0009476399999999999
         }
       ],
       "modelsUsed": [
