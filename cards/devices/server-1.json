@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-1",
-  "updatedAt": "2026-12-23T01:20:13.230Z",
+  "updatedAt": "2026-12-24T01:20:25.413Z",
   "daily": [
     {
       "agent": "all",
@@ -8700,15 +8700,133 @@
       "period": "2026-12-18",
       "totalCost": 26.001399654,
       "totalTokens": 84009237
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 2096228,
+      "cacheReadTokens": 53820232,
+      "inputTokens": 316211,
+      "metadata": {
+        "agents": [
+          "antigravity",
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 847607,
+          "cacheCreationTokens": 847607,
+          "cacheReadTokens": 38223011,
+          "cost": 18.296282199999993,
+          "inputTokens": 356,
+          "modelName": "claude-opus-5-6",
+          "outputTokens": 193470
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1771719,
+          "cost": 1.18962885,
+          "inputTokens": 149437,
+          "modelName": "gemini-4-neon",
+          "outputTokens": 10889
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 271562,
+          "cacheReadTokens": 1125025,
+          "cost": 1.0179735,
+          "inputTokens": 58,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 22645
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 977059,
+          "cacheReadTokens": 11390397,
+          "cost": 0.573980065,
+          "inputTokens": 372,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 181737
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1310080,
+          "cost": 0.08298887999999999,
+          "inputTokens": 165988,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 21110
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-5-5",
+        "claude-opus-5-6",
+        "claude-sonnet-5-5",
+        "deepseek-v4.1-flash",
+        "gemini-4-neon"
+      ],
+      "outputTokens": 429851,
+      "period": "2026-12-23",
+      "totalCost": 21.16085349499999,
+      "totalTokens": 56683337
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 515136,
+      "cacheReadTokens": 8698792,
+      "inputTokens": 150,
+      "metadata": {
+        "agents": [
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 256501,
+          "cacheCreationTokens": 256501,
+          "cacheReadTokens": 6640695,
+          "cost": 4.335971,
+          "inputTokens": 76,
+          "modelName": "claude-opus-5-6",
+          "outputTokens": 47776
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 175183,
+          "cacheReadTokens": 1990331,
+          "cost": 0.8156626,
+          "inputTokens": 66,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 17854
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 83452,
+          "cacheReadTokens": 67766,
+          "cost": 0.014212459999999998,
+          "inputTokens": 8,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 6205
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-5-5",
+        "claude-opus-5-6",
+        "claude-sonnet-5-5"
+      ],
+      "outputTokens": 71835,
+      "period": "2026-12-24",
+      "totalCost": 5.165846060000001,
+      "totalTokens": 9285913
     }
   ],
   "totals": {
-    "cacheCreationTokens": 120800601,
-    "cacheReadTokens": 2461615132,
-    "inputTokens": 160708858,
-    "outputTokens": 19340281,
-    "totalCost": 1750.4277267108,
-    "totalTokens": 2764501058,
+    "cacheCreationTokens": 123411965,
+    "cacheReadTokens": 2524134156,
+    "inputTokens": 161025219,
+    "outputTokens": 19841967,
+    "totalCost": 1776.7544262657998,
+    "totalTokens": 2830470308,
     "unpricedModels": [
       "chat_model",
       "muse-spark-1.2-contributor-free"
@@ -8717,7 +8835,7 @@
   "tools": [
     [
       "Claude Code",
-      1317.5743365408
+      1343.9010360957998
     ],
     [
       "Codex",
