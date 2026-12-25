@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-1",
-  "updatedAt": "2026-12-24T01:20:25.413Z",
+  "updatedAt": "2026-12-25T01:20:28.919Z",
   "daily": [
     {
       "agent": "all",
@@ -4702,7 +4702,7 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 730919,
-          "cost": 0.39432436000000004,
+          "cost": 0.39432435999999993,
           "inputTokens": 877355,
           "modelName": "qwen3.7-plus",
           "outputTokens": 8841
@@ -4752,7 +4752,7 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2318517,
-          "cost": 1.22487828,
+          "cost": 1.2248782799999998,
           "inputTokens": 2745800,
           "modelName": "qwen3.7-plus",
           "outputTokens": 21136
@@ -4773,7 +4773,7 @@
       ],
       "outputTokens": 70467,
       "period": "2026-06-10",
-      "totalCost": 5.042833430000001,
+      "totalCost": 5.04283343,
       "totalTokens": 12562394
     },
     {
@@ -4817,7 +4817,7 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 581959,
-          "cost": 0.15274796000000002,
+          "cost": 0.15274796,
           "inputTokens": 300658,
           "modelName": "qwen3.7-plus",
           "outputTokens": 5754
@@ -8772,9 +8772,9 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 515136,
-      "cacheReadTokens": 8698792,
-      "inputTokens": 150,
+      "cacheCreationTokens": 1015825,
+      "cacheReadTokens": 32087552,
+      "inputTokens": 378,
       "metadata": {
         "agents": [
           "claude"
@@ -8782,22 +8782,22 @@
       },
       "modelBreakdowns": [
         {
-          "cacheCreation1hTokens": 256501,
-          "cacheCreationTokens": 256501,
-          "cacheReadTokens": 6640695,
-          "cost": 4.335971,
-          "inputTokens": 76,
+          "cacheCreation1hTokens": 562898,
+          "cacheCreationTokens": 562898,
+          "cacheReadTokens": 28772859,
+          "cost": 12.812003799999996,
+          "inputTokens": 252,
           "modelName": "claude-opus-5-6",
-          "outputTokens": 47776
+          "outputTokens": 127662
         },
         {
           "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 175183,
-          "cacheReadTokens": 1990331,
-          "cost": 0.8156626,
-          "inputTokens": 66,
+          "cacheCreationTokens": 369475,
+          "cacheReadTokens": 3246927,
+          "cost": 1.6055961999999995,
+          "inputTokens": 118,
           "modelName": "claude-sonnet-5-5",
-          "outputTokens": 17854
+          "outputTokens": 35698
         },
         {
           "cacheCreation1hTokens": 0,
@@ -8814,19 +8814,19 @@
         "claude-opus-5-6",
         "claude-sonnet-5-5"
       ],
-      "outputTokens": 71835,
+      "outputTokens": 169565,
       "period": "2026-12-24",
-      "totalCost": 5.165846060000001,
-      "totalTokens": 9285913
+      "totalCost": 14.43181246,
+      "totalTokens": 33273320
     }
   ],
   "totals": {
-    "cacheCreationTokens": 123411965,
-    "cacheReadTokens": 2524134156,
-    "inputTokens": 161025219,
-    "outputTokens": 19841967,
-    "totalCost": 1776.7544262657998,
-    "totalTokens": 2830470308,
+    "cacheCreationTokens": 123912654,
+    "cacheReadTokens": 2547522916,
+    "inputTokens": 161025447,
+    "outputTokens": 19939697,
+    "totalCost": 1786.0203926658,
+    "totalTokens": 2854457715,
     "unpricedModels": [
       "chat_model",
       "muse-spark-1.2-contributor-free"
@@ -8835,7 +8835,7 @@
   "tools": [
     [
       "Claude Code",
-      1343.9010360957998
+      1353.1670024958
     ],
     [
       "Codex",
