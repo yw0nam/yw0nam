@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-2",
-  "updatedAt": "2026-12-31T01:25:12.650Z",
+  "updatedAt": "2027-01-01T01:25:13.944Z",
   "daily": [
     {
       "agent": "all",
@@ -3538,19 +3538,19 @@
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 38123809,
-          "cost": 16.653903675000002,
-          "inputTokens": 8086897,
-          "modelName": "gemini-4-helium",
-          "outputTokens": 175945
-        },
-        {
-          "cacheCreationTokens": 0,
           "cacheReadTokens": 25084436,
           "cost": 14.555456399999999,
           "inputTokens": 2198937,
           "modelName": "gemini-4-neon",
           "outputTokens": 194363
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 38123809,
+          "cost": 10.880550400999999,
+          "inputTokens": 8086897,
+          "modelName": "gemini-4-helium",
+          "outputTokens": 175945
         },
         {
           "cacheCreation1hTokens": 306167,
@@ -3610,7 +3610,7 @@
       ],
       "outputTokens": 2835375,
       "period": "2026-12-21",
-      "totalCost": 167.54494929199996,
+      "totalCost": 161.77159601799997,
       "totalTokens": 516495657
     },
     {
@@ -4109,7 +4109,7 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 49489920,
-          "cost": 7.277519999999997,
+          "cost": 4.754646400000004,
           "inputTokens": 1508304,
           "modelName": "gemini-4-helium",
           "outputTokens": 104416
@@ -4163,7 +4163,7 @@
       ],
       "outputTokens": 5743984,
       "period": "2026-12-30",
-      "totalCost": 369.9689576879996,
+      "totalCost": 367.4460840879996,
       "totalTokens": 1276441509
     }
   ],
@@ -4175,13 +4175,13 @@
     ],
     "inputTokens": 193733011,
     "outputTokens": 88987690,
-    "totalCost": 4783.177428064999,
+    "totalCost": 4774.8812011909995,
     "totalTokens": 19517999977
   },
   "tools": [
     [
       "Claude Code",
-      4640.607523364999
+      4632.311296491
     ],
     [
       "Codex",
