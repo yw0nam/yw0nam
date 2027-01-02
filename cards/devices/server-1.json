@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "server-1",
-  "updatedAt": "2027-01-01T01:20:26.821Z",
+  "updatedAt": "2027-01-02T01:20:26.912Z",
   "daily": [
     {
       "agent": "all",
@@ -7563,19 +7563,19 @@
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 316278,
+          "cost": 1.3266462,
+          "inputTokens": 727673,
+          "modelName": "gemini-3.8-flash-medium",
+          "outputTokens": 7299
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 2048384,
           "cost": 1.1599664,
           "inputTokens": 277814,
           "modelName": "gpt-6.1-sol",
           "outputTokens": 39950
-        },
-        {
-          "cacheCreationTokens": 0,
-          "cacheReadTokens": 316278,
-          "cost": 0.6633231,
-          "inputTokens": 727673,
-          "modelName": "gemini-3.8-flash-medium",
-          "outputTokens": 7299
         }
       ],
       "modelsUsed": [
@@ -7585,7 +7585,7 @@
       ],
       "outputTokens": 47712,
       "period": "2026-10-02",
-      "totalCost": 3.6764848999999997,
+      "totalCost": 4.339808,
       "totalTokens": 3940250
     },
     {
@@ -8104,7 +8104,7 @@
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
-          "cost": 0.00731925,
+          "cost": 0.0146385,
           "inputTokens": 7564,
           "modelName": "gemini-3.8-flash-medium",
           "outputTokens": 130
@@ -8115,7 +8115,7 @@
       ],
       "outputTokens": 130,
       "period": "2026-11-17",
-      "totalCost": 0.00731925,
+      "totalCost": 0.0146385,
       "totalTokens": 8003
     },
     {
@@ -8815,7 +8815,7 @@
     "cacheReadTokens": 2545282408,
     "inputTokens": 161599590,
     "outputTokens": 20158898,
-    "totalCost": 1777.2325385177999,
+    "totalCost": 1777.9031808677998,
     "totalTokens": 2852741251,
     "unpricedModels": [
       "chat_model",
@@ -8825,7 +8825,7 @@
   "tools": [
     [
       "Claude Code",
-      1353.0473580478
+      1353.7180003977999
     ],
     [
       "Codex",
